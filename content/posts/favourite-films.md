@@ -28,6 +28,7 @@ Some of my favourite films:
 - Underground Railroad, mini-series on slavery in the US
 - Sinners, racism in the US, with people collaborating with white supremacist turning into vampires
 - Missippi Burning, racism in the US
+- Captain Philips and other documentary-style films by Paul Greengrass
 
 Some of my favourite series:
 
