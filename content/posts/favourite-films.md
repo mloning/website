@@ -24,7 +24,13 @@ Some of my favourite films:
 - Das Lehrerzimmer
 - Herr Bachmann und seine Klasse
 - Sound of Metal
+- Past Lives
+- Bande de filles and Petite Mamman by Céline Sciamma
+
+Nature documentaries 
 - [La Panthère des Neiges](<https://fr.wikipedia.org/wiki/La_Panth%C3%A8re_des_neiges_(film)>) and [Le Chant des Forêts](https://www.vincentmunier.com/portfolio/le-chant-des-forets/) de Vincent Munier
+
+On slavery and racism in the US
 - Underground Railroad, mini-series on slavery in the US
 - Sinners, racism in the US, with people collaborating with white supremacist turning into vampires
 - Missippi Burning, racism in the US
