@@ -52,6 +52,8 @@ tags: ["travel"]
 - Cité de la Musique
 - Musée d'Archéologie Nationale
 - Musée Marmottan Monet
+- Musée du Parfum
+- Musée National d'Histoire Naturelle 
 
 Most museums in Paris are free on some occasions, including:
 
