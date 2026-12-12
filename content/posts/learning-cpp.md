@@ -71,6 +71,7 @@ Below are some highlights.
 
 ## C++ shortcomings and its future
 
+- https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast
 - [C++26 is done: ISO C++ standards meeting Trip Report](https://news.ycombinator.com/item?id=47565365) HackerNews thread
 - [Why I don't spend time with Modern C++ anymore](https://news.ycombinator.com/item?id=11720659)
 - [Linus Torvalds on C++](https://harmful.cat-v.org/software/c++/linus)
