@@ -106,7 +106,7 @@ Most museums in Paris are free on some occasions, including:
 - Piscine Pailleron (33m)
 - Piscine Pontoise (33m)
 - Molitor Hotel piscine (only accessible through hotel)
-
+- [Piscine du Palais des Sports de Puteaux](https://www.puteaux.fr/sports-et-loisirs/palais-des-sports/piscine-du-palais-des-sports/) (50m, all-year heated outdoor pool)
 ## Meetups and interest groups
 
 - PyData Paris (meetups and annual conference)
