@@ -85,6 +85,7 @@ Below are some highlights.
 - [Rust Devs Think We’re Hopeless; Let’s Prove Them Wrong (with C++ Memory Leaks)!](https://www.babaei.net/blog/rust-devs-think-we-are-hopeless-lets-prove-them-wrong-with-cpp-memory-leaks/)
 - [Lessons Learnt from a Rust Rewrite](https://gaultier.github.io/blog/lessons_learned_from_a_successful_rust_rewrite.html)
 - Comparing with Rust: "In my experience, C++ is a much more complicated language. The 8 ways to initialize something, the 5 types of values (xvalues etc.), inconsistent formatting conventions, inconsistent naming conventions, the rule of 5, exceptions, always remembering to check `this != other` when doing a move assignment operator, perfect forwarding, SFINAE, workarounds for not having a great equivalent to traits, etc. Part of knowing the language is also knowing the conventions on top that are necessary in order to write it more safely and faster (if your move constructor is not noexcept it'll cause copies to occur when growing a vector of that object), and learning the many non-ideal competing ways that people do things, like error handling." ([HackerNews comment](https://news.ycombinator.com/item?id=45606560))
+- https://safe-c-project.github.io/ (memory-safe subset of C++)
 
 ## My notes
 
