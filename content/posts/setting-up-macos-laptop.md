@@ -46,7 +46,6 @@ eval "$(/opt/homebrew/bin/brew shellenv)"
 
 ```bash
 brew install \
-  alacritty \
   bat \
   bitwarden \
   btop \
@@ -55,11 +54,14 @@ brew install \
   fd \
   fzf \
   gh \
+  gdu \
+  ghostty \
   gpg \
   htop \
   jq \
   llvm \
   lua \
+  luarocks \
   neovim \
   node \
   nushell \
