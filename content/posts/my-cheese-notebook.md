@@ -19,10 +19,11 @@ tags: ["learning"]
 - Vacherin Fribourgeois — fondant, vache, rustique, résineux et animal
 
 - Munster — crémeux, vache, puissant, boisé et chaleureux
-- Pont-l'Évêque — crémeux, vache, doux, fruité et légèrement boisé (Square-shaped, slightly milder than Munster), avec cidre/pomme
+- Point-l'Évêque — crémeux, vache, doux, fruité et légèrement boisé (Square-shaped, slightly milder than Munster), avec cidre/pomme
+- Abbaye de la Pierre-qui-Vire fromage, crémeux, on roadtrip through Burgundy to Annecy
 
 - Bleu de l'Océan — crémeux, vache, salin, iodé et légèrement piquant, cacahuete
 
 - Crottin (de Chavignol) — ferme (ou sec), chèvre, caprin, noiseté et légèrement acide 
 
-Jus de raisin — (vin blanc sans alcool), accompagnement 
+Just de raisin — (vin blanc sans alcool), accompagnement 
