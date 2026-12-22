@@ -5,14 +5,12 @@ draft: true
 ---
 
 ## Intro
-
 There are main considerations when thinking about food and diet:
 
 - Flavour and culinary culture
-- Nutrition and health
-- Economic and social impact of food production
-- Ecological impact of food production and global justice
+- Impact of food production (ecological, social, economic, global justice)
 - Animal suffering
+- Nutrition and health
 
 ## Flavour and culinary culture
 
@@ -21,6 +19,7 @@ I also appreciate culinary culture and the social experiences associated with pr
 But compared with others, I seem to be less swayed by flavour.
 One of my favourite foods is porridge, just oats and water, maybe with some fresh pears and pear jam, or blueberries when available.
 
+## Impact of food production 
 For (2), see
 UN reports, e.g. Livestock’s Long Shadow: http://www.fao.org/3/a-a0701e.pdf
 Meat Atlas (Heinrich Böll Stiftung): https://www.boell.de/de/fleischatlas
@@ -30,8 +29,14 @@ For (2) and (3), see e.g. planetary health diet:
 https://eatforum.org/eat-lancet-commission/
 https://www.theguardian.com/environment/2019/jan/16/new-plant-focused-diet-would-transform-planets-future-say-scientists (summary)
 
+## Animal suffering
 For (3), see e.g. works from philosophers Peter Singer (animal welfare), Gary Francione (animal rights). I am convinced that (2) and (3) are strong reasons to minimize animal products in our consumption.
 
+Main principle: **You should not cause any unnecessary suffering to sentient beings.** Defining what's necessary is hard, but in many context, animal products are solely consumed for pleasure rather than necessity.
+
+**If you can't see it, don't eat it** https://www.theguardian.com/commentisfree/2026/dec/22/tour-poultry-farm-chicken-sustainable-environment
+
+"if you can’t see it, don’t eat it. If no one is prepared to let journalists into their farms or factories, you should ask yourself why. And if you don’t want to see it, you should ask yourself the same question. If the reality is unbearable, it should also be uneatable."
 ## Nutrition and health
 
 Health-related diet info to keep in mind when following a vegetarian or vegan diet.
