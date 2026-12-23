@@ -24,7 +24,6 @@ Some of my favourite films:
 - Das Lehrerzimmer
 - Herr Bachmann und seine Klasse
 - Sound of Metal
-- Past Lives
 - Bande de filles and Petite Mamman by Céline Sciamma
 
 Nature documentaries 
@@ -35,20 +34,26 @@ On slavery and racism in the US
 - Sinners, racism in the US, with people collaborating with white supremacist turning into vampires
 - Missippi Burning, racism in the US
 
+About love and relationships:
+- Normal People
+- Alle Anderen, about the necessary demasking in intimate relationships, a topic picked up later again, but this time in a father-daughter relationship in Toni Erdmann
+- Past Lives
+- Close 
+
 
 - Captain Philips and other documentary-style films by Paul Greengrass
 
-Some of my favourite series:
 
 - Chernobyl, historical drama about the Chernobyl disaster
+- Dopesick, series about OxyContin, its regulation, and the drug crisis it caused
+
 - Derry Girls
 
-Films I watched that I want to remember
 
 - [Jeunes Mères](https://en.wikipedia.org/wiki/Young_Mothers)
 - [Pucallpa la Europea](https://es.wikipedia.org/wiki/Pucallpa_la_Europea) (Santi)
 - [Runa Simi](https://www.imdb.com/title/tt36591452/) (Augusto and Fernando, translating Disney films into Quechua)
 
-What else I watched:
 
-- Dopesick, series about OxyContin, its regulation, and the drug crisis it caused
+
+- 
