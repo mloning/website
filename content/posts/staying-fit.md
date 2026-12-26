@@ -13,13 +13,11 @@ Here's what I believe I should be doing in an ideal world to stay physically fit
 - Running or swimming
 - Juggling
 
-| Modality                                  | Physiological adaptation                                                                                     |
-| ----------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
-| **Weightlifting**                         | Maximal strength, anaerobic + alactic                                                                        |
-| **Functional training (Hyrox, CrossFit)** | Mixed impact, lactate clearance, work capacity, strength-endurance, aerobic oxidative + anaerobic glycolytic |
-| **Running or swimming**                   | Repetitive impact, respiratory efficiency, aerobic oxidative                                                 |
-| **Yoga, Animal Flow**                     | Body coordination, mobility, recovery                                                                        |
+Sports nutrition
 
+- Protein, vegan, for animo acid completeness and balance either based on soy or on brown rice and peas 
+- Creatine
+- also see [Eating Well]({{% relref "/posts/eating-well.md" %}})
 ## Animal Flow
 
 - The Cat
