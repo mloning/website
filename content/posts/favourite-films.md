@@ -44,16 +44,22 @@ About love and relationships:
 - Captain Philips and other documentary-style films by Paul Greengrass
 
 
+- The Voice of Hind Rajab, about Isreal's invasion and war crime of the Gaza Strip, by Kaouther Ben Hania, also see her film Four Daughters
+
 - Chernobyl, historical drama about the Chernobyl disaster
 - Dopesick, series about OxyContin, its regulation, and the drug crisis it caused
 
 - Derry Girls
 
-
 - [Jeunes Mères](https://en.wikipedia.org/wiki/Young_Mothers)
 - [Pucallpa la Europea](https://es.wikipedia.org/wiki/Pucallpa_la_Europea) (Santi)
 - [Runa Simi](https://www.imdb.com/title/tt36591452/) (Augusto and Fernando, translating Disney films into Quechua)
 
+About Islamist radicalisation:
 
+- Four Daughters, documentary with re-enactment about the loss of two sister to radical jihadism and Daesh, by Kaouther Ben Hania, also see Of Fathers and Sons
+- Of Fathers and Sons, under-cover documentary about radicalisation in a family during the Syrian Civil War
 
-- 
+About the Syrian Civil War
+- For Sama, documentary
+- City of Ghosts, documentary, by Matthew Heineman, also see Cartel Land
