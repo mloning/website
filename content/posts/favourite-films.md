@@ -45,7 +45,7 @@ comedy docuseries How to by John Wilson (e.g. How to Put up Scaffolding), produc
 - Captain Philips and other documentary-style films by Paul Greengrass
 
 
-- The Voice of Hind Rajab, about Isreal's invasion and war crime of the Gaza Strip, by Kaouther Ben Hania, also see her film Four Daughters
+- The Voice of Hind Rajab, hybrid dramatisation/documentary, about Isreal's invasion and war crime of the Gaza Strip, by Kaouther Ben Hania, also see her film Four Daughters
 
 - Chernobyl, historical drama about the Chernobyl disaster
 - Dopesick, series about OxyContin, its regulation, and the drug crisis it caused
@@ -58,7 +58,7 @@ comedy docuseries How to by John Wilson (e.g. How to Put up Scaffolding), produc
 
 About Islamist radicalisation:
 
-- Four Daughters, documentary with re-enactment about the loss of two sister to radical jihadism and Daesh in Tunisia, by Kaouther Ben Hania, also see Of Fathers and Sons
+- Four Daughters, hybrid documentary (re-enactment) about the loss of two sister to radical jihadism and Daesh in Tunisia, by Kaouther Ben Hania, also see Of Fathers and Sons
 - Of Fathers and Sons, under-cover documentary about radicalisation in a family during the Syrian Civil War
 
 About the Syrian Civil War
